@@ -1,0 +1,15 @@
+{
+  "client_id": "https://jaybainss.github.io/tcg-pulse-client/tcg-pulse-server.json",
+  "client_name": "TCG Pulse (card-shop server)",
+  "redirect_uris": [
+    "https://tcg.aeopium.com/pulse/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
